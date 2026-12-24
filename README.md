@@ -1,7 +1,7 @@
  <!-- Profile README -->
 <div align="center">
 
-<img src="assets/Computer Coding GIF by Butlerm.gif" width="100%" alt="Rameen Roshni — Computer Science & Software Development"/>
+<img src="assets/Computer Coing GIF by Butlerm.gif" width="100%" alt="Rameen Roshni — Computer Science & Software Development"/>
 
 <br/>
 
@@ -17,7 +17,7 @@
 
 ## About Me
 
-Hello! I'm **Rameen Roshni**, a Computer Science student passionate about software development and exploring innovative technologies.
+I'm **Rameen Roshni**, a Computer Science student passionate about software development and exploring innovative technologies.
 
 ## Tech Stack
 
