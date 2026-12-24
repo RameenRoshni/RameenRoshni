@@ -1,7 +1,7 @@
  <!-- Profile README -->
 <div align="center">
 
-<img src="assets/rameenroshni-banner.gif" width="100%" alt="Rameen Roshni — Computer Science & Software Development"/>
+<img src="assets/rameenroshni_github_banner.gif" width="100%" alt="Rameen Roshni — Computer Science & Software Development"/>
 
 <br/>
 
